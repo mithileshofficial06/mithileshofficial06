@@ -127,10 +127,10 @@ Full-stack immunization tracker for India built on the official UIP schedule —
 <tr>
 <td width="50%" valign="top">
 
-### 📈 [GraphOne](https://github.com/mithileshofficial06/graphone) — [live](https://graphone-pi.vercel.app)
-AI intelligence platform tracking 50,000+ AI companies and $100B+ in funding — a global data layer for the AI economy.
+### [Kibble](https://github.com/mithileshofficial06/Kibble) — [live](https://kibble-two-pi.vercel.app)
+Wallet contract that makes an AI agent earn its spending limit from real sales, sends the profit to its owner, and stops the agent by itself when something goes wrong.
 
-`Next.js` `TypeScript` `Supabase`
+`Solidity` `TypeScript` `AI Agents` `Next.js`
 
 </td>
 <td width="50%" valign="top">
@@ -162,10 +162,6 @@ Scholarship-fraud risk-triage engine for college committees, using entity resolu
 <br/><br/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=mithileshofficial06&theme=radical&border=302b63&stroke=302b63&ring=a78bfa&fire=a78bfa&currStreakLabel=a78bfa&sideLabels=ffffff&background=0f0c29&dates=888888" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mithileshofficial06&theme=react-dark&bg_color=0f0c29&color=a78bfa&line=a78bfa&point=ffffff&area=true&hide_border=true"/>
 
 </div>
 
