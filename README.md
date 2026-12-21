@@ -1,39 +1,53 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=MITHILESH%20K%20S&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20Builder%20%7C%20Cybersecurity%20Enthusiast&descColor=c9c9e8&descAlignY=58&descSize=17&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b1f33,100:14405f&height=190&section=header&text=MITHILESH%20K%20S&fontSize=48&fontColor=ffffff&fontAlignY=42&desc=Full-Stack%20Development%20%20%7C%20%20Applied%20AI%20%20%7C%20%20Security&descColor=c9d8e6&descAlignY=68&descSize=18" width="100%" alt="Mithilesh K S. Full-stack development, applied AI and security." />
 
-<br/>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Mithilesh+%F0%9F%91%8B;I+build+AI-powered+%26+full-stack+products;Security+tinkerer+%7C+CSE+Student+%40+LICET;Always+shipping+something+new+%F0%9F%9A%80)](https://git.io/typing-svg)
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=mithileshofficial06&label=Profile+Views&color=7c3aed&style=for-the-badge" />
-
-<p>
-<a href="https://www.linkedin.com/in/mithilesh06/"><img src="https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://github.com/mithileshofficial06"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-</p>
+<a href="https://mithileshhh.vercel.app"><img src="https://img.shields.io/badge/Portfolio-14405F?style=for-the-badge" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/mithilesh06/"><img src="https://img.shields.io/badge/LinkedIn-14405F?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="mailto:mithileshofficial06@gmail.com"><img src="https://img.shields.io/badge/Email-14405F?style=for-the-badge" alt="Email" /></a>
 
 </div>
 
 <br/>
 
-## 🧑‍💻 About Me
+## About Me
 
-```yaml
-name:      Mithilesh K S
-college:   LICET — Loyola ICAM College of Engineering and Technology
-location:  Chennai, Tamil Nadu, India 🇮🇳
-focus:     Full-Stack Web Development · AI/ML · Cybersecurity
-currently: Building AI-assisted tools for education, healthcare & security
-learning:  Advanced system design & applied ML
-fun_fact:  I'd rather automate it than do it twice
-```
+I am a Computer Science and Engineering student at Loyola-ICAM College of Engineering and Technology (LICET), Chennai. I build complete products: the interface people use, the backend behind it, and the AI and security work that makes it dependable. My projects cover legal aid, healthcare, education, finance and developer tools. You can reach me at [mithileshofficial06@gmail.com](mailto:mithileshofficial06@gmail.com).
+
+<table>
+<tr>
+<td valign="top"><b>Full-stack development</b></td>
+<td valign="top">Web applications built end to end with Next.js, React, Node.js and Python, from the database to a live site.</td>
+</tr>
+<tr>
+<td valign="top"><b>Applied AI</b></td>
+<td valign="top">Document reading, semantic search and AI agents, with fixed rules and human review wherever a decision matters.</td>
+</tr>
+<tr>
+<td valign="top"><b>Security</b></td>
+<td valign="top">Role-based access, encrypted data and spending limits, plus hands-on testing with Burp Suite and Kali Linux.</td>
+</tr>
+<tr>
+<td valign="top"><b>Current work</b></td>
+<td valign="top">AI-assisted tools for education, healthcare and security.</td>
+</tr>
+<tr>
+<td valign="top"><b>Learning</b></td>
+<td valign="top">Advanced system design and applied machine learning.</td>
+</tr>
+<tr>
+<td valign="top"><b>Education</b></td>
+<td valign="top">B.E. Computer Science and Engineering, LICET, 2024 to 2028.</td>
+</tr>
+<tr>
+<td valign="top"><b>Location</b></td>
+<td valign="top">Chennai, Tamil Nadu, India.</td>
+</tr>
+</table>
 
 <br/>
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <table>
 <tr><td><b>Languages</b></td><td>
@@ -85,13 +99,13 @@ fun_fact:  I'd rather automate it than do it twice
 
 <br/>
 
-## 🚀 Top Projects
+## Top Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### ⚖️ [Justify-Sync](https://github.com/mithileshofficial06/Justify-Sync) — [live](https://justify-sync.vercel.app)
+### [Justify-Sync](https://github.com/mithileshofficial06/Justify-Sync) — [live](https://justify-sync.vercel.app)
 Finds undertrial prisoners in Indian district jails who qualify for release under Section 479 BNSS, and routes verified cases to District Legal Services Authority lawyers — with a human confirming every decision.
 
 `TypeScript` `Next.js` `Legal Tech` `Social Impact`
@@ -99,7 +113,7 @@ Finds undertrial prisoners in Indian district jails who qualify for release unde
 </td>
 <td width="50%" valign="top">
 
-### 📧 [InboxIQ](https://github.com/mithileshofficial06/InboxIQ) — [live](https://inbox-iq-frontend-three.vercel.app)
+### [InboxIQ](https://github.com/mithileshofficial06/InboxIQ) — [preview](https://inbox-iq-frontend-three.vercel.app)
 AI-powered Gmail analytics platform with OAuth login, automatic email categorization, sentiment analysis, and RAG-based semantic search over your inbox.
 
 `TypeScript` `AI` `OAuth` `RAG`
@@ -109,7 +123,7 @@ AI-powered Gmail analytics platform with OAuth login, automatic email categoriza
 <tr>
 <td width="50%" valign="top">
 
-### 🗺️ [codemap](https://github.com/mithileshofficial06/codemap) — [live](https://codebase-api.vercel.app)
+### [codemap](https://github.com/mithileshofficial06/codemap) — [live](https://codebase-api.vercel.app)
 AI-powered codebase intelligence tool that turns a repository into an interactive visual map, built as a Turborepo monorepo with Gemini AI and D3.js.
 
 `TypeScript` `Express` `Gemini AI` `D3.js`
@@ -117,7 +131,7 @@ AI-powered codebase intelligence tool that turns a repository into an interactiv
 </td>
 <td width="50%" valign="top">
 
-### 💉 [Vaxi-Track](https://github.com/mithileshofficial06/VaxiTrack)
+### [Vaxi-Track](https://github.com/mithileshofficial06/VaxiTrack)
 Full-stack immunization tracker for India built on the official UIP schedule — automates AI-generated voice call & SMS reminders and gives admins real-time analytics dashboards.
 
 `FastAPI` `Next.js` `MongoDB` `Twilio` `AI`
@@ -135,7 +149,7 @@ Wallet contract that makes an AI agent earn its spending limit from real sales, 
 </td>
 <td width="50%" valign="top">
 
-### 🎓 [scholar-shield](https://github.com/mithileshofficial06/scholar-shield)
+### [scholar-shield](https://github.com/mithileshofficial06/scholar-shield)
 Scholarship-fraud risk-triage engine for college committees, using entity resolution and contradiction detection over applications — flags for review, never auto-decides.
 
 `TypeScript` `Fraud Detection` `EdTech`
@@ -146,37 +160,21 @@ Scholarship-fraud risk-triage engine for college committees, using entity resolu
 
 <div align="center">
 
-<a href="https://github.com/mithileshofficial06?tab=repositories"><img src="https://img.shields.io/badge/View%20all%20repositories-7c3aed?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://github.com/mithileshofficial06?tab=repositories"><img src="https://img.shields.io/badge/View%20all%20repositories-14405F?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 </div>
 
 <br/>
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
-<img height="175em" src="https://github-readme-stats.vercel.app/api?username=mithileshofficial06&show_icons=true&theme=radical&include_all_commits=true&count_private=true&border_color=302b63&title_color=a78bfa&icon_color=a78bfa&bg_color=0f0c29"/>
-<img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mithileshofficial06&layout=compact&theme=radical&border_color=302b63&title_color=a78bfa&bg_color=0f0c29"/>
+<img height="175em" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=mithileshofficial06&show_icons=true&hide_rank=true&hide=stars,issues&custom_title=GitHub%20Activity&disable_animations=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=6cb6ff&icon_color=6cb6ff&text_color=c9d1d9&border_color=30363d"/>
+<img height="175em" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mithileshofficial06&layout=compact&disable_animations=true&bg_color=0d1117&title_color=6cb6ff&icon_color=6cb6ff&text_color=c9d1d9&border_color=30363d"/>
 
 <br/><br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mithileshofficial06&theme=radical&border=302b63&stroke=302b63&ring=a78bfa&fire=a78bfa&currStreakLabel=a78bfa&sideLabels=ffffff&background=0f0c29&dates=888888" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mithilesh06/)
-&nbsp;
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mithileshofficial06)
-
-<br/>
-
-*"Code. Build. Break. Fix. Repeat."* 🚀
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%"/>
+<img alt="Contribution streak" src="https://github-readme-streak-stats.herokuapp.com/?user=mithileshofficial06&disable_animations=true&background=0d1117&border=30363d&stroke=30363d&ring=6cb6ff&fire=6cb6ff&currStreakLabel=6cb6ff&currStreakNum=ffffff&sideNums=ffffff&sideLabels=c9d1d9&dates=8b949e" />
 
 </div>
